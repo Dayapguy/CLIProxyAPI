@@ -1,4 +1,5 @@
 # CLI Proxy API
+(I'm not the creator. It's for my personal use).
 
 English | [中文](README_CN.md) | [日本語](README_JA.md)
 
